@@ -1,0 +1,13 @@
+event_id,return_period_year,duration_minutes
+T5_D240_chicago,5.0,240.0
+T8_D210_chicago,8.0,210.0
+T10_D180_chicago,10.0,180.0
+FAD_RP20_D090_R050,20.0,90.0
+T20_D300_chicago,20.0,300.0
+T30_D330_chicago,30.0,330.0
+PRR_RP039_D255_chicago,39.0,255.0
+V11_FM_RP040_D195_chicago,40.0,195.0
+V12_RP045_D195_chicago,45.0,195.0
+T50_D180_chicago,50.0,180.0
+QMR_V14_RP067_D285_chicago,67.0,285.0
+T100_D180_chicago,100.0,180.0
