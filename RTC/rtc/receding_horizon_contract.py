@@ -1,0 +1,3 @@
+from __future__ import annotations
+
+DIRECT_TFV_STEP3_CONTRACT = "PROJECT7_DIRECT_TFV_109ACT_RECEDING_MPC_V6"

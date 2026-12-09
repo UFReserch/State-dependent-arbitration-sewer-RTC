@@ -1,0 +1,3 @@
+from __future__ import annotations
+
+DIRECT_TFV_TRAINING_CONTRACT = "PROJECT7_DIRECT_TFV_CORE_TRAINING_V5"

@@ -1,0 +1,7 @@
+from __future__ import annotations
+
+CURRENT_THREE_FAMILY_SOURCES = (
+    "STEP2_H10_PROBE_SCALE_0.50",
+    "STEP2_H10_PROBE_SCALE_1.00",
+    "TYPE_AWARE_HYDRAULIC_PRESSURE",
+)
