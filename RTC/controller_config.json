@@ -1,0 +1,30 @@
+{
+  "methods": [
+    "proposed"
+  ],
+  "nodes": 932,
+  "conduits": 1167,
+  "sensors": 89,
+  "supervisory_controls": 82,
+  "controlled_kinds": {
+    "pump": 57,
+    "orifice": 16,
+    "weir": 9
+  },
+  "observation_seconds": 300,
+  "control_seconds": 600,
+  "history_frames": 13,
+  "first_control_minutes": 60,
+  "rainfall_warmup_minutes": 120,
+  "recession_minutes": 360,
+  "label_free_horizon_minutes": 120,
+  "label_total_horizon_minutes": 360,
+  "max_single_move": 0.5,
+  "joint_changed_count_limit": 20,
+  "action_support": "q95",
+  "score": "frozen pointwise asinh return regression with ridge",
+  "admission": "argmin over engineering-feasible candidates and HOLD=0; strictly negative active score required",
+  "priority_objective": false,
+  "baseline_dominance_gate": false,
+  "extra_safety_arbitration": false
+}
