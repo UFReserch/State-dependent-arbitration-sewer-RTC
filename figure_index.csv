@@ -1,0 +1,8 @@
+figure,script,release_scope
+Fig. 3,Figures/Fig3/plot_reconstruction_and_runtime.py,public aggregate results
+Fig. 4,Figures/Fig4/plot_flood_mitigation.py,public system TFV
+Fig. 5,Figures/Fig5/plot_candidate_arbitration.py,public decision aggregates
+Fig. 6(b),Figures/Fig6/plot_system_flood_balance.py,system totals only; panels a/c/d data withheld
+Fig. 7,Figures/Fig7/plot_hydraulic_utilization.py,system and event aggregates
+Fig. S1,Figures/FigS1/plot_prediction_errors.py,40 and 90 system-TFV pairs
+Fig. S2,Figures/FigS2/plot_local_hydraulics.py,source only; all local hydraulic data withheld
